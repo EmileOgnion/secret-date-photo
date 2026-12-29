@@ -1,4 +1,4 @@
-# ONION SECRET v2 — 仕組みまとめ
+# secret-date-photo — 仕組みまとめ
 
 PNG画像の中に「通常の画像」「暗号化された裏データ」「暗号化された日記」「ダミーモード用の無害なメモ」を同居させる、Python製の個人用セキュリティツール。`onion_secret.py`（または難読化版 `onion_secret_obf.py`）1ファイルで完結する。
 
